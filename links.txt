@@ -1,0 +1,7 @@
+https://developer.espressif.com/blog/2026/01/fuzzing/
+
+https://github.com/MaxCamillo/esp32-fuzzing-framework
+
+https://ieeexplore.ieee.org/document/9360889
+
+
